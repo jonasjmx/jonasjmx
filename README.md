@@ -1,6 +1,3 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/jonasjmx/jonasjmx/main/videoperfil.gif" width="100%" alt="Profile banner"/>
-</div>
 <h2 align="center">Hi, I'm Jonathan 👋</h2>
  
 <p align="center">
