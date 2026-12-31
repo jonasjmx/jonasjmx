@@ -32,3 +32,17 @@
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/jonasjmx/jonasjmx/main/assets/stack-telefono.svg">
   <img src="https://raw.githubusercontent.com/jonasjmx/jonasjmx/main/assets/stack.svg" width="100%" alt="Stack. Desarrollo: Python, C# / .NET, TypeScript, JavaScript, React, Flutter, SQL. Backend y datos: FastAPI, SQL Server, PostgreSQL, MySQL, MariaDB. Infraestructura: Linux, Docker, KVM, Prometheus, Grafana. Cloud y redes: Azure, Cloudflare, Cisco, Google Cloud, AWS. IA: Claude Code, Codex, Antigravity, MCP.">
 </picture>
+
+<!-- Separador -->
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/jonasjmx/jonasjmx/main/assets/separador-3-telefono.svg">
+  <img src="https://raw.githubusercontent.com/jonasjmx/jonasjmx/main/assets/separador-3.svg" width="100%" alt="">
+</picture>
+</p>
+ 
+<!-- 4. Contribuciones, lenguajes y commits -->
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/jonasjmx/jonasjmx/main/assets/contribuciones-telefono.svg">
+  <img src="https://raw.githubusercontent.com/jonasjmx/jonasjmx/main/assets/contribuciones.svg" width="100%" alt="Calendario 3D de contribuciones del último año, con commits, mejor racha y lenguajes más usados.">
+</picture>
